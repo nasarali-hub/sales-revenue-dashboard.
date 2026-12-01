@@ -1,0 +1,501 @@
+Date,Product,Category,Region,Sales Channel,Units Sold,Unit Price,Revenue
+2026-11-28,HyperRack Switch 48P,Enterprise Hardware,Latin America,Marketplace,5,1517.96,7589.8
+2026-11-25,DataMesh Enterprise License,Cloud & AI Software,North America,Enterprise Sales,5,2593.43,12967.15
+2026-11-25,DataMesh Enterprise License,Cloud & AI Software,Europe,Direct Online,2,2432.25,4864.5
+2026-11-24,DataMesh Enterprise License,Cloud & AI Software,Europe,Direct Online,7,2557.54,17902.78
+2026-11-24,DataMesh Enterprise License,Cloud & AI Software,Europe,Enterprise Sales,4,2292.18,9168.72
+2026-11-22,24/7 SRE Priority Retainer,Managed Services,Europe,Direct Online,7,3328.47,23299.29
+2026-11-22,PrecisionTrack Wireless Mouse,Peripherals,North America,Direct Online,38,112.72,4283.36
+2026-11-22,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Retail Partner,35,117.74,4120.9
+2026-11-21,BioMetric Access Hub,Enterprise Hardware,Europe,Direct Online,12,627.32,7527.84
+2026-11-20,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Retail Partner,15,797.62,11964.3
+2026-11-20,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,21,268.26,5633.46
+2026-11-19,"AeroBook Ultra 16""",Smart Devices,North America,Enterprise Sales,19,1683.88,31993.72
+2026-11-18,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,10,1337.27,13372.7
+2026-11-17,4K Conference Cam AI,Peripherals,Latin America,Direct Online,31,423.43,13126.33
+2026-11-17,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Retail Partner,25,763.52,19088
+2026-11-16,DataMesh Enterprise License,Cloud & AI Software,North America,Direct Online,7,2301.65,16111.55
+2026-11-16,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,2,1307.55,2615.1
+2026-11-15,EdgeCompute Node X4,Enterprise Hardware,Europe,Direct Online,2,2010.03,4020.06
+2026-11-15,PulseAI Analytics Suite,Cloud & AI Software,Latin America,Retail Partner,13,1341.04,17433.52
+2026-11-15,DataMesh Enterprise License,Cloud & AI Software,Latin America,Direct Online,5,2479.41,12397.05
+2026-11-15,"UltraWide 38"" Curved Display",Peripherals,Asia Pacific,Retail Partner,27,861.42,23258.34
+2026-11-15,DataMesh Enterprise License,Cloud & AI Software,Latin America,Direct Online,7,2526.65,17686.55
+2026-11-14,NVMe Storage Array 16TB,Enterprise Hardware,North America,Enterprise Sales,7,2087.92,14615.44
+2026-11-13,NoiseShield ANC Headset,Smart Devices,Latin America,Marketplace,32,277.99,8895.68
+2026-11-13,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Retail Partner,15,516.56,7748.4
+2026-11-11,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,13,1269.92,16508.96
+2026-11-11,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Marketplace,9,804.23,7238.07
+2026-11-10,"VisionTab Pro 14""",Smart Devices,Europe,Direct Online,2,1179.89,2359.78
+2026-11-09,24/7 SRE Priority Retainer,Managed Services,Europe,Retail Partner,5,3324.7,16623.5
+2026-11-07,DataMesh Enterprise License,Cloud & AI Software,North America,Marketplace,5,2504.08,12520.4
+2026-11-07,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,16,1167.79,18684.64
+2026-11-07,DataMesh Enterprise License,Cloud & AI Software,Asia Pacific,Direct Online,4,2478.19,9912.76
+2026-11-06,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Direct Online,11,745.73,8203.03
+2026-11-06,Quarterly Security Audit,Managed Services,North America,Direct Online,10,1862.87,18628.7
+2026-11-06,StudioDock Thunderbolt 5,Smart Devices,North America,Enterprise Sales,58,325.22,18862.76
+2026-11-06,Quarterly Security Audit,Managed Services,North America,Enterprise Sales,7,1859.62,13017.34
+2026-11-04,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,24,120.87,2900.88
+2026-11-04,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Direct Online,15,1216.84,18252.6
+2026-11-01,"VisionTab Pro 14""",Smart Devices,Latin America,Direct Online,2,1178.11,2356.22
+2026-10-31,"VisionTab Pro 14""",Smart Devices,Latin America,Direct Online,1,1123.09,1123.09
+2026-10-31,Cloud Migration Sprint,Managed Services,Latin America,Retail Partner,1,4435.71,4435.71
+2026-10-31,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,1,1372,1372
+2026-10-31,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,19,481.04,9139.76
+2026-10-31,StudioDock Thunderbolt 5,Smart Devices,Europe,Marketplace,10,323.19,3231.9
+2026-10-30,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Retail Partner,19,291.97,5547.43
+2026-10-29,NoiseShield ANC Headset,Smart Devices,North America,Enterprise Sales,16,296.61,4745.76
+2026-10-29,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Direct Online,6,1354.85,8129.1
+2026-10-27,PrecisionTrack Wireless Mouse,Peripherals,Europe,Direct Online,11,122.89,1351.79
+2026-10-25,PulseAI Analytics Suite,Cloud & AI Software,Europe,Enterprise Sales,3,1330.64,3991.92
+2026-10-24,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Enterprise Sales,13,821.25,10676.25
+2026-10-23,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,3,470.19,1410.57
+2026-10-23,DataMesh Enterprise License,Cloud & AI Software,North America,Retail Partner,1,2424.97,2424.97
+2026-10-23,NoiseShield ANC Headset,Smart Devices,Latin America,Direct Online,17,296.52,5040.84
+2026-10-23,StudioDock Thunderbolt 5,Smart Devices,North America,Enterprise Sales,31,345.27,10703.37
+2026-10-21,Cloud Migration Sprint,Managed Services,Europe,Enterprise Sales,7,4505.34,31537.38
+2026-10-21,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Direct Online,4,1229.32,4917.28
+2026-10-21,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Marketplace,11,182.9,2011.9
+2026-10-20,StudioDock Thunderbolt 5,Smart Devices,Asia Pacific,Direct Online,12,317.49,3809.88
+2026-10-20,PulseAI Analytics Suite,Cloud & AI Software,Europe,Marketplace,7,1339.63,9377.41
+2026-10-20,StudioDock Thunderbolt 5,Smart Devices,Europe,Direct Online,12,351.55,4218.6
+2026-10-20,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,2,1231.76,2463.52
+2026-10-19,HyperRack Switch 48P,Enterprise Hardware,North America,Direct Online,6,1440.55,8643.3
+2026-10-18,4K Conference Cam AI,Peripherals,North America,Direct Online,26,424.11,11026.86
+2026-10-18,Quarterly Security Audit,Managed Services,Europe,Direct Online,1,1879.09,1879.09
+2026-10-17,24/7 SRE Priority Retainer,Managed Services,North America,Direct Online,4,3004.17,12016.68
+2026-10-16,EdgeCompute Node X4,Enterprise Hardware,Latin America,Enterprise Sales,3,2018.95,6056.85
+2026-10-15,"AeroBook Ultra 16""",Smart Devices,Latin America,Retail Partner,4,1737.22,6948.88
+2026-10-15,NoiseShield ANC Headset,Smart Devices,Europe,Marketplace,22,295.33,6497.26
+2026-10-14,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Direct Online,11,1187.72,13064.92
+2026-10-12,PrecisionTrack Wireless Mouse,Peripherals,Latin America,Direct Online,3,118.08,354.24
+2026-10-12,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Enterprise Sales,18,668.52,12033.36
+2026-10-11,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,3,1840.79,5522.37
+2026-10-11,PulseAI Analytics Suite,Cloud & AI Software,North America,Retail Partner,4,1319.01,5276.04
+2026-10-10,StudioDock Thunderbolt 5,Smart Devices,Asia Pacific,Direct Online,15,308.8,4632
+2026-10-10,PulseAI Analytics Suite,Cloud & AI Software,Europe,Enterprise Sales,14,1285.55,17997.7
+2026-10-09,NoiseShield ANC Headset,Smart Devices,Europe,Retail Partner,10,260.38,2603.8
+2026-10-07,PulseAI Analytics Suite,Cloud & AI Software,North America,Enterprise Sales,11,1323.33,14556.63
+2026-10-07,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,3,464.37,1393.11
+2026-10-07,4K Conference Cam AI,Peripherals,North America,Enterprise Sales,26,375.5,9763
+2026-10-06,Quarterly Security Audit,Managed Services,North America,Enterprise Sales,16,1945.8,31132.8
+2026-10-06,PrecisionTrack Wireless Mouse,Peripherals,Europe,Retail Partner,28,122.63,3433.64
+2026-10-04,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Direct Online,14,514.52,7203.28
+2026-10-03,BioMetric Access Hub,Enterprise Hardware,North America,Marketplace,1,627.23,627.23
+2026-10-02,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Retail Partner,15,502.73,7540.95
+2026-10-02,DataMesh Enterprise License,Cloud & AI Software,North America,Marketplace,1,2585.13,2585.13
+2026-10-01,StudioDock Thunderbolt 5,Smart Devices,Europe,Marketplace,10,331.66,3316.6
+2026-10-01,24/7 SRE Priority Retainer,Managed Services,North America,Marketplace,3,3082.56,9247.68
+2026-09-30,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,6,264.47,1586.82
+2026-09-29,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,20,845.18,16903.6
+2026-09-27,"UltraWide 38"" Curved Display",Peripherals,Europe,Marketplace,21,866.33,18192.93
+2026-09-26,"AeroBook Ultra 16""",Smart Devices,Europe,Retail Partner,9,1675.06,15075.54
+2026-09-25,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Direct Online,15,1152.34,17285.1
+2026-09-24,24/7 SRE Priority Retainer,Managed Services,Europe,Retail Partner,7,3298.41,23088.87
+2026-09-24,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,26,285.83,7431.58
+2026-09-23,4K Conference Cam AI,Peripherals,Europe,Direct Online,27,418.29,11293.83
+2026-09-21,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,13,1603.71,20848.23
+2026-09-20,ErgoKey Mechanical Pro,Peripherals,Latin America,Enterprise Sales,12,196.83,2361.96
+2026-09-19,4K Conference Cam AI,Peripherals,North America,Direct Online,10,387.44,3874.4
+2026-09-18,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Enterprise Sales,6,809.2,4855.2
+2026-09-17,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,11,1699.59,18695.49
+2026-09-16,NoiseShield ANC Headset,Smart Devices,North America,Enterprise Sales,47,263.4,12379.8
+2026-09-16,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Retail Partner,17,472.4,8030.8
+2026-09-14,4K Conference Cam AI,Peripherals,Europe,Direct Online,18,382.85,6891.3
+2026-09-14,PulseAI Analytics Suite,Cloud & AI Software,North America,Enterprise Sales,5,1328.38,6641.9
+2026-09-14,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,15,1275.87,19138.05
+2026-09-14,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,23,487.16,11204.68
+2026-09-13,EdgeCompute Node X4,Enterprise Hardware,Latin America,Direct Online,10,2000.13,20001.3
+2026-09-12,24/7 SRE Priority Retainer,Managed Services,Asia Pacific,Enterprise Sales,3,3153.1,9459.3
+2026-09-12,StudioDock Thunderbolt 5,Smart Devices,North America,Marketplace,19,319,6061
+2026-09-11,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Direct Online,24,496.88,11925.12
+2026-09-11,4K Conference Cam AI,Peripherals,North America,Enterprise Sales,29,416.54,12079.66
+2026-09-09,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,13,1376.32,17892.16
+2026-09-09,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Retail Partner,6,178.35,1070.1
+2026-09-09,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Marketplace,11,470.64,5177.04
+2026-09-08,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,22,277.96,6115.12
+2026-09-08,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,12,1891.31,22695.72
+2026-09-08,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,27,118.82,3208.14
+2026-09-08,HyperRack Switch 48P,Enterprise Hardware,North America,Direct Online,2,1442.64,2885.28
+2026-09-08,ErgoKey Mechanical Pro,Peripherals,Latin America,Enterprise Sales,45,195.29,8788.05
+2026-09-07,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,6,1254.57,7527.42
+2026-09-06,PulseAI Analytics Suite,Cloud & AI Software,North America,Enterprise Sales,6,1344.48,8066.88
+2026-09-06,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Retail Partner,9,282.7,2544.3
+2026-09-05,DataMesh Enterprise License,Cloud & AI Software,Asia Pacific,Enterprise Sales,3,2313.88,6941.64
+2026-09-05,PrecisionTrack Wireless Mouse,Peripherals,Europe,Marketplace,33,123.5,4075.5
+2026-09-04,StudioDock Thunderbolt 5,Smart Devices,Europe,Direct Online,38,312.87,11889.06
+2026-09-04,Quarterly Security Audit,Managed Services,North America,Marketplace,7,1861.94,13033.58
+2026-09-03,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,10,1078.41,10784.1
+2026-09-02,"VisionTab Pro 14""",Smart Devices,Europe,Direct Online,8,1133.84,9070.72
+2026-09-02,DataMesh Enterprise License,Cloud & AI Software,Latin America,Retail Partner,6,2571.45,15428.7
+2026-08-31,DataMesh Enterprise License,Cloud & AI Software,Latin America,Marketplace,1,2337.27,2337.27
+2026-08-30,ErgoKey Mechanical Pro,Peripherals,Europe,Enterprise Sales,8,186.94,1495.52
+2026-08-28,"UltraWide 38"" Curved Display",Peripherals,Asia Pacific,Direct Online,9,921.41,8292.69
+2026-08-27,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,16,296.25,4740
+2026-08-25,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Marketplace,17,503.35,8556.95
+2026-08-24,"VisionTab Pro 14""",Smart Devices,Europe,Enterprise Sales,11,1212.57,13338.27
+2026-08-22,BioMetric Access Hub,Enterprise Hardware,North America,Enterprise Sales,8,651.45,5211.6
+2026-08-22,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Marketplace,2,513.93,1027.86
+2026-08-21,24/7 SRE Priority Retainer,Managed Services,Europe,Direct Online,3,3308.2,9924.6
+2026-08-21,4K Conference Cam AI,Peripherals,North America,Retail Partner,23,377.21,8675.83
+2026-08-21,PrecisionTrack Wireless Mouse,Peripherals,Europe,Enterprise Sales,29,114.02,3306.58
+2026-08-21,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Retail Partner,5,1377.95,6889.75
+2026-08-20,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Marketplace,28,116.41,3259.48
+2026-08-20,NVMe Storage Array 16TB,Enterprise Hardware,Latin America,Enterprise Sales,8,2113.1,16904.8
+2026-08-19,NVMe Storage Array 16TB,Enterprise Hardware,North America,Direct Online,6,2275.38,13652.28
+2026-08-18,"VisionTab Pro 14""",Smart Devices,North America,Enterprise Sales,6,1086.19,6517.14
+2026-08-17,4K Conference Cam AI,Peripherals,Europe,Enterprise Sales,21,388.12,8150.52
+2026-08-16,NoiseShield ANC Headset,Smart Devices,North America,Retail Partner,28,293.24,8210.72
+2026-08-16,NVMe Storage Array 16TB,Enterprise Hardware,Asia Pacific,Retail Partner,5,2101.32,10506.6
+2026-08-16,BioMetric Access Hub,Enterprise Hardware,Europe,Direct Online,9,648.41,5835.69
+2026-08-14,4K Conference Cam AI,Peripherals,Europe,Direct Online,4,401.9,1607.6
+2026-08-13,Quarterly Security Audit,Managed Services,Europe,Enterprise Sales,2,1848.45,3696.9
+2026-08-13,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Retail Partner,14,525.83,7361.62
+2026-08-13,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Direct Online,5,469.56,2347.8
+2026-08-11,HyperRack Switch 48P,Enterprise Hardware,North America,Marketplace,10,1396.75,13967.5
+2026-08-11,NoiseShield ANC Headset,Smart Devices,Europe,Retail Partner,11,284.7,3131.7
+2026-08-10,Cloud Migration Sprint,Managed Services,North America,Marketplace,2,4631.15,9262.3
+2026-08-10,4K Conference Cam AI,Peripherals,Asia Pacific,Direct Online,20,424.22,8484.4
+2026-08-08,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Direct Online,10,478.65,4786.5
+2026-08-06,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Direct Online,31,270.36,8381.16
+2026-08-06,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,35,264.86,9270.1
+2026-08-05,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Direct Online,2,769.4,1538.8
+2026-08-03,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,2,1833.22,3666.44
+2026-08-03,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,3,1249.26,3747.78
+2026-08-02,Quarterly Security Audit,Managed Services,Europe,Enterprise Sales,6,2028.64,12171.84
+2026-08-02,DataMesh Enterprise License,Cloud & AI Software,Europe,Direct Online,4,2293.7,9174.8
+2026-08-02,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Enterprise Sales,3,816.35,2449.05
+2026-08-02,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,34,126.43,4298.62
+2026-07-30,ErgoKey Mechanical Pro,Peripherals,Latin America,Enterprise Sales,6,200.37,1202.22
+2026-07-30,HyperRack Switch 48P,Enterprise Hardware,North America,Retail Partner,8,1374.64,10997.12
+2026-07-30,BioMetric Access Hub,Enterprise Hardware,Europe,Direct Online,9,676.73,6090.57
+2026-07-28,ErgoKey Mechanical Pro,Peripherals,Europe,Direct Online,32,193.63,6196.16
+2026-07-28,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,5,1810.28,9051.4
+2026-07-28,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Direct Online,4,193.15,772.6
+2026-07-26,4K Conference Cam AI,Peripherals,Asia Pacific,Enterprise Sales,33,391.08,12905.64
+2026-07-25,StudioDock Thunderbolt 5,Smart Devices,Asia Pacific,Direct Online,24,335.81,8059.44
+2026-07-23,24/7 SRE Priority Retainer,Managed Services,Europe,Retail Partner,4,3282.08,13128.32
+2026-07-23,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Retail Partner,14,508.68,7121.52
+2026-07-23,StudioDock Thunderbolt 5,Smart Devices,Asia Pacific,Enterprise Sales,39,320.62,12504.18
+2026-07-22,ErgoKey Mechanical Pro,Peripherals,North America,Direct Online,27,176.56,4767.12
+2026-07-21,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Direct Online,5,2203.57,11017.85
+2026-07-21,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,10,2021.96,20219.6
+2026-07-20,ErgoKey Mechanical Pro,Peripherals,North America,Marketplace,22,188.83,4154.26
+2026-07-19,DataMesh Enterprise License,Cloud & AI Software,North America,Retail Partner,6,2513.3,15079.8
+2026-07-18,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,5,477.6,2388
+2026-07-17,24/7 SRE Priority Retainer,Managed Services,Latin America,Enterprise Sales,4,3167.47,12669.88
+2026-07-16,DataMesh Enterprise License,Cloud & AI Software,North America,Direct Online,5,2479.2,12396
+2026-07-16,Quarterly Security Audit,Managed Services,Europe,Marketplace,1,2071.73,2071.73
+2026-07-14,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,12,506.61,6079.32
+2026-07-14,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Direct Online,3,830.85,2492.55
+2026-07-13,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,14,855.06,11970.84
+2026-07-12,4K Conference Cam AI,Peripherals,Europe,Enterprise Sales,14,373.8,5233.2
+2026-07-11,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,41,263.23,10792.43
+2026-07-11,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,2,1296.04,2592.08
+2026-07-10,PulseAI Analytics Suite,Cloud & AI Software,North America,Enterprise Sales,8,1289.07,10312.56
+2026-07-10,NoiseShield ANC Headset,Smart Devices,Europe,Direct Online,5,296.2,1481
+2026-07-09,ErgoKey Mechanical Pro,Peripherals,North America,Enterprise Sales,9,198.47,1786.23
+2026-07-08,HyperRack Switch 48P,Enterprise Hardware,Asia Pacific,Direct Online,4,1377.57,5510.28
+2026-07-07,HyperRack Switch 48P,Enterprise Hardware,Europe,Direct Online,11,1323.41,14557.51
+2026-07-06,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Direct Online,8,527.23,4217.84
+2026-07-05,24/7 SRE Priority Retainer,Managed Services,North America,Retail Partner,6,3038.68,18232.08
+2026-07-04,DataMesh Enterprise License,Cloud & AI Software,North America,Marketplace,5,2316.83,11584.15
+2026-07-04,NVMe Storage Array 16TB,Enterprise Hardware,North America,Direct Online,5,2076.86,10384.3
+2026-07-03,Cloud Migration Sprint,Managed Services,Europe,Retail Partner,3,4489,13467
+2026-07-02,Cloud Migration Sprint,Managed Services,Europe,Direct Online,1,4280.92,4280.92
+2026-07-02,PulseAI Analytics Suite,Cloud & AI Software,Europe,Enterprise Sales,13,1387.8,18041.4
+2026-07-02,EdgeCompute Node X4,Enterprise Hardware,Latin America,Direct Online,10,1794.71,17947.1
+2026-06-28,ZeroTrust Vault Add-on,Cloud & AI Software,Latin America,Direct Online,6,761.58,4569.48
+2026-06-28,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Enterprise Sales,13,506.81,6588.53
+2026-06-28,"UltraWide 38"" Curved Display",Peripherals,Europe,Enterprise Sales,20,858.29,17165.8
+2026-06-27,EdgeCompute Node X4,Enterprise Hardware,Europe,Marketplace,10,1873.72,18737.2
+2026-06-27,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,11,1106.31,12169.41
+2026-06-27,"UltraWide 38"" Curved Display",Peripherals,Latin America,Direct Online,14,932.93,13061.02
+2026-06-26,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Retail Partner,4,504.16,2016.64
+2026-06-26,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Direct Online,4,117.24,468.96
+2026-06-26,NVMe Storage Array 16TB,Enterprise Hardware,Asia Pacific,Retail Partner,6,2089.07,12534.42
+2026-06-25,"VisionTab Pro 14""",Smart Devices,Europe,Enterprise Sales,7,1113.15,7792.05
+2026-06-23,DataMesh Enterprise License,Cloud & AI Software,Europe,Enterprise Sales,6,2416.26,14497.56
+2026-06-23,"UltraWide 38"" Curved Display",Peripherals,Europe,Direct Online,11,926.88,10195.68
+2026-06-23,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Enterprise Sales,13,1114.75,14491.75
+2026-06-22,24/7 SRE Priority Retainer,Managed Services,North America,Marketplace,5,3040.15,15200.75
+2026-06-22,Quarterly Security Audit,Managed Services,North America,Retail Partner,3,2050.54,6151.62
+2026-06-22,Cloud Migration Sprint,Managed Services,North America,Enterprise Sales,8,4796.48,38371.84
+2026-06-21,DataMesh Enterprise License,Cloud & AI Software,North America,Enterprise Sales,9,2364.37,21279.33
+2026-06-21,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Retail Partner,4,805.65,3222.6
+2026-06-20,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Enterprise Sales,12,518.99,6227.88
+2026-06-18,"AeroBook Ultra 16""",Smart Devices,Europe,Direct Online,5,1598.45,7992.25
+2026-06-18,Quarterly Security Audit,Managed Services,Europe,Direct Online,10,1885.9,18859
+2026-06-15,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Enterprise Sales,21,528.37,11095.77
+2026-06-15,ErgoKey Mechanical Pro,Peripherals,North America,Direct Online,25,184.74,4618.5
+2026-06-15,DataMesh Enterprise License,Cloud & AI Software,Asia Pacific,Direct Online,1,2604.34,2604.34
+2026-06-15,24/7 SRE Priority Retainer,Managed Services,North America,Enterprise Sales,8,3197.68,25581.44
+2026-06-13,ErgoKey Mechanical Pro,Peripherals,North America,Direct Online,18,191.8,3452.4
+2026-06-10,HyperRack Switch 48P,Enterprise Hardware,North America,Enterprise Sales,4,1512.61,6050.44
+2026-06-10,PrecisionTrack Wireless Mouse,Peripherals,Latin America,Retail Partner,8,127.12,1016.96
+2026-06-10,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Enterprise Sales,23,532.77,12253.71
+2026-06-10,EdgeCompute Node X4,Enterprise Hardware,Europe,Enterprise Sales,9,1791.81,16126.29
+2026-06-09,BioMetric Access Hub,Enterprise Hardware,Europe,Direct Online,15,650.57,9758.55
+2026-06-09,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Retail Partner,13,507.11,6592.43
+2026-06-09,"UltraWide 38"" Curved Display",Peripherals,Asia Pacific,Enterprise Sales,5,953.33,4766.65
+2026-06-08,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Retail Partner,8,607.42,4859.36
+2026-06-07,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Retail Partner,20,511.23,10224.6
+2026-06-06,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Enterprise Sales,3,2257.8,6773.4
+2026-06-05,BioMetric Access Hub,Enterprise Hardware,Europe,Enterprise Sales,13,656.16,8530.08
+2026-05-30,PrecisionTrack Wireless Mouse,Peripherals,Latin America,Enterprise Sales,42,117.65,4941.3
+2026-05-30,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Retail Partner,31,199.65,6189.15
+2026-05-28,Quarterly Security Audit,Managed Services,North America,Direct Online,10,1908.01,19080.1
+2026-05-28,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Retail Partner,7,1228.63,8600.41
+2026-05-28,DataMesh Enterprise License,Cloud & AI Software,Europe,Enterprise Sales,7,2499.7,17497.9
+2026-05-27,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,17,481.75,8189.75
+2026-05-22,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Retail Partner,10,185.57,1855.7
+2026-05-20,Quarterly Security Audit,Managed Services,North America,Enterprise Sales,4,1863.46,7453.84
+2026-05-19,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Retail Partner,13,817.52,10627.76
+2026-05-19,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Enterprise Sales,3,488.75,1466.25
+2026-05-18,"VisionTab Pro 14""",Smart Devices,Latin America,Enterprise Sales,13,1204.27,15655.51
+2026-05-17,StudioDock Thunderbolt 5,Smart Devices,Europe,Enterprise Sales,3,342.41,1027.23
+2026-05-16,BioMetric Access Hub,Enterprise Hardware,North America,Retail Partner,17,633.21,10764.57
+2026-05-16,ErgoKey Mechanical Pro,Peripherals,Europe,Direct Online,10,193.97,1939.7
+2026-05-15,"AeroBook Ultra 16""",Smart Devices,Asia Pacific,Retail Partner,6,1647.48,9884.88
+2026-05-14,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Direct Online,4,2164.65,8658.6
+2026-05-13,24/7 SRE Priority Retainer,Managed Services,Europe,Enterprise Sales,3,3294.62,9883.86
+2026-05-12,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,9,1770.05,15930.45
+2026-05-12,NoiseShield ANC Headset,Smart Devices,Europe,Marketplace,6,271.84,1631.04
+2026-05-10,4K Conference Cam AI,Peripherals,Latin America,Retail Partner,12,381.96,4583.52
+2026-05-10,ErgoKey Mechanical Pro,Peripherals,Latin America,Enterprise Sales,6,176.42,1058.52
+2026-05-10,StudioDock Thunderbolt 5,Smart Devices,Europe,Direct Online,13,328.85,4275.05
+2026-05-09,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Enterprise Sales,19,198.1,3763.9
+2026-05-08,ErgoKey Mechanical Pro,Peripherals,Europe,Marketplace,6,196.03,1176.18
+2026-05-08,PulseAI Analytics Suite,Cloud & AI Software,Latin America,Enterprise Sales,8,1219.37,9754.96
+2026-05-08,PrecisionTrack Wireless Mouse,Peripherals,Europe,Direct Online,20,123.99,2479.8
+2026-05-07,DataMesh Enterprise License,Cloud & AI Software,Europe,Marketplace,4,2296.58,9186.32
+2026-05-07,PulseAI Analytics Suite,Cloud & AI Software,North America,Marketplace,6,1241.05,7446.3
+2026-05-06,NoiseShield ANC Headset,Smart Devices,Latin America,Direct Online,24,275.39,6609.36
+2026-05-06,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Enterprise Sales,3,481.18,1443.54
+2026-05-06,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,9,1600.47,14404.23
+2026-05-05,StudioDock Thunderbolt 5,Smart Devices,North America,Marketplace,3,331.68,995.04
+2026-05-03,4K Conference Cam AI,Peripherals,Europe,Enterprise Sales,31,398.96,12367.76
+2026-05-03,"VisionTab Pro 14""",Smart Devices,North America,Enterprise Sales,3,1220.09,3660.27
+2026-05-03,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Direct Online,7,503.01,3521.07
+2026-05-02,StudioDock Thunderbolt 5,Smart Devices,North America,Direct Online,22,308.44,6785.68
+2026-05-02,Quarterly Security Audit,Managed Services,Asia Pacific,Direct Online,3,2022.64,6067.92
+2026-05-02,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,2,1752.95,3505.9
+2026-05-01,"UltraWide 38"" Curved Display",Peripherals,North America,Enterprise Sales,10,856.09,8560.9
+2026-04-30,PulseAI Analytics Suite,Cloud & AI Software,North America,Retail Partner,4,1326.32,5305.28
+2026-04-30,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,6,521.91,3131.46
+2026-04-30,"VisionTab Pro 14""",Smart Devices,North America,Enterprise Sales,13,1157.12,15042.56
+2026-04-28,DataMesh Enterprise License,Cloud & AI Software,North America,Retail Partner,4,2611.3,10445.2
+2026-04-27,Quarterly Security Audit,Managed Services,North America,Retail Partner,9,2064.19,18577.71
+2026-04-27,DataMesh Enterprise License,Cloud & AI Software,Asia Pacific,Direct Online,6,2287.62,13725.72
+2026-04-27,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,9,1752.94,15776.46
+2026-04-27,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,18,473.84,8529.12
+2026-04-27,HyperRack Switch 48P,Enterprise Hardware,North America,Enterprise Sales,6,1419.74,8518.44
+2026-04-26,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Retail Partner,12,811.56,9738.72
+2026-04-26,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,24,270.14,6483.36
+2026-04-26,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Enterprise Sales,8,768.64,6149.12
+2026-04-25,PrecisionTrack Wireless Mouse,Peripherals,Europe,Retail Partner,10,111.08,1110.8
+2026-04-24,NVMe Storage Array 16TB,Enterprise Hardware,North America,Marketplace,5,2172.09,10860.45
+2026-04-24,ErgoKey Mechanical Pro,Peripherals,Europe,Marketplace,3,194.09,582.27
+2026-04-22,EdgeCompute Node X4,Enterprise Hardware,Latin America,Enterprise Sales,15,1851.05,27765.75
+2026-04-22,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Enterprise Sales,30,126.25,3787.5
+2026-04-21,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Direct Online,3,1373.27,4119.81
+2026-04-20,BioMetric Access Hub,Enterprise Hardware,North America,Marketplace,13,631.34,8207.42
+2026-04-20,DataMesh Enterprise License,Cloud & AI Software,North America,Direct Online,2,2511.57,5023.14
+2026-04-18,NoiseShield ANC Headset,Smart Devices,Europe,Marketplace,26,262.85,6834.1
+2026-04-17,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Direct Online,9,518.81,4669.29
+2026-04-17,24/7 SRE Priority Retainer,Managed Services,Latin America,Direct Online,2,3335.28,6670.56
+2026-04-15,EdgeCompute Node X4,Enterprise Hardware,Asia Pacific,Enterprise Sales,6,1783.13,10698.78
+2026-04-14,PulseAI Analytics Suite,Cloud & AI Software,North America,Marketplace,8,1318.05,10544.4
+2026-04-14,EdgeCompute Node X4,Enterprise Hardware,Europe,Marketplace,5,1951.9,9759.5
+2026-04-13,DataMesh Enterprise License,Cloud & AI Software,Europe,Marketplace,5,2401.66,12008.3
+2026-04-13,DataMesh Enterprise License,Cloud & AI Software,Europe,Enterprise Sales,8,2302.32,18418.56
+2026-04-13,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Enterprise Sales,10,763.1,7631
+2026-04-12,PrecisionTrack Wireless Mouse,Peripherals,Europe,Direct Online,3,112.36,337.08
+2026-04-12,NoiseShield ANC Headset,Smart Devices,North America,Retail Partner,26,293.32,7626.32
+2026-04-09,"UltraWide 38"" Curved Display",Peripherals,North America,Enterprise Sales,4,863.76,3455.04
+2026-04-08,DataMesh Enterprise License,Cloud & AI Software,Europe,Marketplace,3,2342.74,7028.22
+2026-04-07,4K Conference Cam AI,Peripherals,Europe,Marketplace,12,384.7,4616.4
+2026-04-05,4K Conference Cam AI,Peripherals,Latin America,Enterprise Sales,14,406.99,5697.86
+2026-04-05,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Enterprise Sales,21,533.48,11203.08
+2026-04-03,NVMe Storage Array 16TB,Enterprise Hardware,North America,Enterprise Sales,2,2149.92,4299.84
+2026-04-02,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Retail Partner,19,506.66,9626.54
+2026-04-02,BioMetric Access Hub,Enterprise Hardware,Europe,Direct Online,7,649.17,4544.19
+2026-04-01,"AeroBook Ultra 16""",Smart Devices,North America,Direct Online,1,1611.77,1611.77
+2026-03-31,PulseAI Analytics Suite,Cloud & AI Software,Latin America,Enterprise Sales,13,1350.82,17560.66
+2026-03-31,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,25,272.02,6800.5
+2026-03-30,PrecisionTrack Wireless Mouse,Peripherals,Latin America,Enterprise Sales,29,124.83,3620.07
+2026-03-30,NVMe Storage Array 16TB,Enterprise Hardware,Asia Pacific,Direct Online,1,2220.35,2220.35
+2026-03-30,DataMesh Enterprise License,Cloud & AI Software,Latin America,Direct Online,5,2336.17,11680.85
+2026-03-27,ErgoKey Mechanical Pro,Peripherals,North America,Direct Online,22,187.45,4123.9
+2026-03-25,ErgoKey Mechanical Pro,Peripherals,Latin America,Marketplace,6,196.27,1177.62
+2026-03-25,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,6,1212.46,7274.76
+2026-03-24,ZeroTrust Vault Add-on,Cloud & AI Software,Europe,Direct Online,16,733,11728
+2026-03-24,4K Conference Cam AI,Peripherals,North America,Direct Online,26,400.34,10408.84
+2026-03-23,"AeroBook Ultra 16""",Smart Devices,North America,Enterprise Sales,3,1692.9,5078.7
+2026-03-23,"AeroBook Ultra 16""",Smart Devices,Asia Pacific,Enterprise Sales,7,1797.1,12579.7
+2026-03-23,24/7 SRE Priority Retainer,Managed Services,Europe,Enterprise Sales,6,3239.14,19434.84
+2026-03-21,DataMesh Enterprise License,Cloud & AI Software,North America,Direct Online,1,2419.85,2419.85
+2026-03-19,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Retail Partner,14,680.77,9530.78
+2026-03-18,EdgeCompute Node X4,Enterprise Hardware,Europe,Direct Online,5,1919.99,9599.95
+2026-03-17,StudioDock Thunderbolt 5,Smart Devices,North America,Enterprise Sales,14,309.43,4332.02
+2026-03-17,4K Conference Cam AI,Peripherals,Asia Pacific,Direct Online,7,387.54,2712.78
+2026-03-17,PrecisionTrack Wireless Mouse,Peripherals,North America,Retail Partner,33,124.75,4116.75
+2026-03-16,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Enterprise Sales,7,598.8,4191.6
+2026-03-16,ErgoKey Mechanical Pro,Peripherals,North America,Enterprise Sales,30,187.46,5623.8
+2026-03-15,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Direct Online,26,268.86,6990.36
+2026-03-14,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,13,115.36,1499.68
+2026-03-14,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,5,1117.86,5589.3
+2026-03-13,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Enterprise Sales,6,1363.04,8178.24
+2026-03-13,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Direct Online,5,788.09,3940.45
+2026-03-13,"VisionTab Pro 14""",Smart Devices,North America,Enterprise Sales,5,1155.86,5779.3
+2026-03-11,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Retail Partner,19,778.77,14796.63
+2026-03-11,ErgoKey Mechanical Pro,Peripherals,North America,Enterprise Sales,31,176.82,5481.42
+2026-03-11,HyperRack Switch 48P,Enterprise Hardware,Asia Pacific,Marketplace,3,1430.21,4290.63
+2026-03-09,"AeroBook Ultra 16""",Smart Devices,Europe,Enterprise Sales,9,1750.76,15756.84
+2026-03-08,ZeroTrust Vault Add-on,Cloud & AI Software,Latin America,Enterprise Sales,7,804.37,5630.59
+2026-03-07,"VisionTab Pro 14""",Smart Devices,Asia Pacific,Enterprise Sales,3,1161.32,3483.96
+2026-03-06,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,13,291.62,3791.06
+2026-03-05,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Direct Online,4,2012.59,8050.36
+2026-03-05,NVMe Storage Array 16TB,Enterprise Hardware,North America,Direct Online,3,2185.89,6557.67
+2026-03-04,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,8,1229.3,9834.4
+2026-03-04,ZeroTrust Vault Add-on,Cloud & AI Software,Asia Pacific,Retail Partner,5,742.76,3713.8
+2026-03-04,EdgeCompute Node X4,Enterprise Hardware,Asia Pacific,Direct Online,9,1978.63,17807.67
+2026-03-04,ErgoKey Mechanical Pro,Peripherals,Europe,Enterprise Sales,4,187.65,750.6
+2026-03-04,NVMe Storage Array 16TB,Enterprise Hardware,North America,Enterprise Sales,4,2237.27,8949.08
+2026-03-03,"UltraWide 38"" Curved Display",Peripherals,Europe,Enterprise Sales,20,930.72,18614.4
+2026-03-03,StudioDock Thunderbolt 5,Smart Devices,North America,Enterprise Sales,24,325.93,7822.32
+2026-03-02,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Marketplace,15,115.97,1739.55
+2026-03-01,PulseAI Analytics Suite,Cloud & AI Software,North America,Retail Partner,6,1279.9,7679.4
+2026-02-27,EdgeCompute Node X4,Enterprise Hardware,Latin America,Marketplace,10,1795.45,17954.5
+2026-02-27,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,4,1259.37,5037.48
+2026-02-27,NVMe Storage Array 16TB,Enterprise Hardware,Latin America,Marketplace,4,2273.34,9093.36
+2026-02-26,DataMesh Enterprise License,Cloud & AI Software,Asia Pacific,Enterprise Sales,3,2549.51,7648.53
+2026-02-26,"AeroBook Ultra 16""",Smart Devices,North America,Marketplace,5,1612.27,8061.35
+2026-02-25,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,6,896.28,5377.68
+2026-02-24,HyperRack Switch 48P,Enterprise Hardware,North America,Enterprise Sales,13,1494.85,19433.05
+2026-02-23,"AeroBook Ultra 16""",Smart Devices,Asia Pacific,Retail Partner,11,1570.25,17272.75
+2026-02-23,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Marketplace,2,2145.7,4291.4
+2026-02-23,4K Conference Cam AI,Peripherals,Latin America,Enterprise Sales,36,411.44,14811.84
+2026-02-22,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Marketplace,7,476.82,3337.74
+2026-02-22,24/7 SRE Priority Retainer,Managed Services,North America,Retail Partner,4,3331.22,13324.88
+2026-02-21,StudioDock Thunderbolt 5,Smart Devices,North America,Enterprise Sales,44,338.95,14913.8
+2026-02-20,PrecisionTrack Wireless Mouse,Peripherals,North America,Direct Online,22,119.13,2620.86
+2026-02-20,NoiseShield ANC Headset,Smart Devices,North America,Marketplace,33,274.46,9057.18
+2026-02-19,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,7,274.66,1922.62
+2026-02-19,PrecisionTrack Wireless Mouse,Peripherals,Europe,Direct Online,20,111.59,2231.8
+2026-02-19,"VisionTab Pro 14""",Smart Devices,North America,Enterprise Sales,9,1119.59,10076.31
+2026-02-19,DataMesh Enterprise License,Cloud & AI Software,North America,Marketplace,4,2595.05,10380.2
+2026-02-18,DataMesh Enterprise License,Cloud & AI Software,Europe,Retail Partner,5,2525.47,12627.35
+2026-02-17,"VisionTab Pro 14""",Smart Devices,North America,Direct Online,8,1213.03,9704.24
+2026-02-17,DataMesh Enterprise License,Cloud & AI Software,North America,Enterprise Sales,4,2488.43,9953.72
+2026-02-17,ErgoKey Mechanical Pro,Peripherals,Latin America,Direct Online,15,183.98,2759.7
+2026-02-17,EdgeCompute Node X4,Enterprise Hardware,Asia Pacific,Enterprise Sales,9,1878.54,16906.86
+2026-02-17,Cloud Migration Sprint,Managed Services,Asia Pacific,Retail Partner,3,4616.51,13849.53
+2026-02-17,4K Conference Cam AI,Peripherals,North America,Marketplace,13,384.33,4996.29
+2026-02-16,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,42,112.25,4714.5
+2026-02-15,"VisionTab Pro 14""",Smart Devices,Europe,Retail Partner,10,1207.27,12072.7
+2026-02-15,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,3,847.6,2542.8
+2026-02-14,PrecisionTrack Wireless Mouse,Peripherals,Asia Pacific,Direct Online,4,113.39,453.56
+2026-02-13,PulseAI Analytics Suite,Cloud & AI Software,Europe,Enterprise Sales,8,1272.23,10177.84
+2026-02-13,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Marketplace,18,598.33,10769.94
+2026-02-13,EdgeCompute Node X4,Enterprise Hardware,Asia Pacific,Direct Online,7,1867.15,13070.05
+2026-02-12,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,9,1324.51,11920.59
+2026-02-12,BioMetric Access Hub,Enterprise Hardware,Asia Pacific,Direct Online,16,661.59,10585.44
+2026-02-11,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Enterprise Sales,10,272.26,2722.6
+2026-02-11,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Retail Partner,19,195.45,3713.55
+2026-02-11,ErgoKey Mechanical Pro,Peripherals,North America,Retail Partner,9,187.99,1691.91
+2026-02-10,"AeroBook Ultra 16""",Smart Devices,North America,Retail Partner,6,1708.69,10252.14
+2026-02-10,StudioDock Thunderbolt 5,Smart Devices,Europe,Enterprise Sales,25,319.58,7989.5
+2026-02-08,Quarterly Security Audit,Managed Services,North America,Direct Online,6,1983.96,11903.76
+2026-02-08,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Enterprise Sales,15,526.64,7899.6
+2026-02-07,EdgeCompute Node X4,Enterprise Hardware,Asia Pacific,Direct Online,9,1758.34,15825.06
+2026-02-07,NoiseShield ANC Headset,Smart Devices,Europe,Direct Online,3,272.59,817.77
+2026-02-07,Quarterly Security Audit,Managed Services,Europe,Direct Online,10,1912.96,19129.6
+2026-02-06,StudioDock Thunderbolt 5,Smart Devices,North America,Retail Partner,20,335.76,6715.2
+2026-02-04,NoiseShield ANC Headset,Smart Devices,Latin America,Enterprise Sales,38,284.5,10811
+2026-02-03,DataMesh Enterprise License,Cloud & AI Software,Latin America,Retail Partner,3,2433.86,7301.58
+2026-02-03,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,9,1257.71,11319.39
+2026-02-03,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,9,885.19,7966.71
+2026-02-02,PrecisionTrack Wireless Mouse,Peripherals,Europe,Retail Partner,33,115.8,3821.4
+2026-02-01,StudioDock Thunderbolt 5,Smart Devices,Latin America,Direct Online,13,311.84,4053.92
+2026-02-01,PrecisionTrack Wireless Mouse,Peripherals,Latin America,Enterprise Sales,39,125.68,4901.52
+2026-01-29,Cloud Migration Sprint,Managed Services,Europe,Enterprise Sales,7,4404.15,30829.05
+2026-01-29,"UltraWide 38"" Curved Display",Peripherals,North America,Retail Partner,16,924.76,14796.16
+2026-01-29,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,6,481.19,2887.14
+2026-01-27,NoiseShield ANC Headset,Smart Devices,North America,Enterprise Sales,38,284.9,10826.2
+2026-01-27,NVMe Storage Array 16TB,Enterprise Hardware,Latin America,Direct Online,2,2286.72,4573.44
+2026-01-27,NoiseShield ANC Headset,Smart Devices,Europe,Retail Partner,9,279.39,2514.51
+2026-01-26,StudioDock Thunderbolt 5,Smart Devices,Europe,Retail Partner,6,321.98,1931.88
+2026-01-25,CloudSync Pro Seat Pack,Cloud & AI Software,Latin America,Direct Online,1,468.42,468.42
+2026-01-24,StudioDock Thunderbolt 5,Smart Devices,North America,Direct Online,30,342.37,10271.1
+2026-01-23,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Enterprise Sales,12,784.55,9414.6
+2026-01-20,NoiseShield ANC Headset,Smart Devices,North America,Marketplace,1,280.5,280.5
+2026-01-20,ErgoKey Mechanical Pro,Peripherals,North America,Retail Partner,17,202.22,3437.74
+2026-01-19,CloudSync Pro Seat Pack,Cloud & AI Software,Europe,Retail Partner,13,506.26,6581.38
+2026-01-19,NoiseShield ANC Headset,Smart Devices,North America,Direct Online,24,290.29,6966.96
+2026-01-17,ErgoKey Mechanical Pro,Peripherals,Europe,Enterprise Sales,32,183.61,5875.52
+2026-01-17,"UltraWide 38"" Curved Display",Peripherals,Europe,Enterprise Sales,9,927.53,8347.77
+2026-01-16,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Enterprise Sales,20,467.64,9352.8
+2026-01-15,"UltraWide 38"" Curved Display",Peripherals,North America,Direct Online,18,869.29,15647.22
+2026-01-15,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Retail Partner,15,474.47,7117.05
+2026-01-14,ErgoKey Mechanical Pro,Peripherals,Europe,Enterprise Sales,31,181.39,5623.09
+2026-01-14,NoiseShield ANC Headset,Smart Devices,Europe,Direct Online,24,263.47,6323.28
+2026-01-14,"VisionTab Pro 14""",Smart Devices,North America,Marketplace,7,1195.73,8370.11
+2026-01-13,StudioDock Thunderbolt 5,Smart Devices,North America,Retail Partner,29,346.85,10058.65
+2026-01-12,4K Conference Cam AI,Peripherals,Europe,Retail Partner,6,393.21,2359.26
+2026-01-12,ZeroTrust Vault Add-on,Cloud & AI Software,Latin America,Enterprise Sales,25,792.54,19813.5
+2026-01-12,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Marketplace,3,1289.62,3868.86
+2026-01-11,BioMetric Access Hub,Enterprise Hardware,North America,Retail Partner,19,682.55,12968.45
+2026-01-11,ErgoKey Mechanical Pro,Peripherals,Europe,Direct Online,10,191.93,1919.3
+2026-01-10,NoiseShield ANC Headset,Smart Devices,Europe,Enterprise Sales,42,279.92,11756.64
+2026-01-10,4K Conference Cam AI,Peripherals,Europe,Marketplace,17,415.98,7071.66
+2026-01-09,"AeroBook Ultra 16""",Smart Devices,Asia Pacific,Marketplace,12,1565.21,18782.52
+2026-01-09,StudioDock Thunderbolt 5,Smart Devices,Europe,Enterprise Sales,12,336.24,4034.88
+2026-01-09,CloudSync Pro Seat Pack,Cloud & AI Software,Asia Pacific,Enterprise Sales,20,501.02,10020.4
+2026-01-08,PulseAI Analytics Suite,Cloud & AI Software,Asia Pacific,Direct Online,9,1253.81,11284.29
+2026-01-07,4K Conference Cam AI,Peripherals,Latin America,Retail Partner,17,381.41,6483.97
+2026-01-06,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Marketplace,18,200.7,3612.6
+2026-01-06,4K Conference Cam AI,Peripherals,North America,Direct Online,28,393.56,11019.68
+2026-01-05,PrecisionTrack Wireless Mouse,Peripherals,Europe,Direct Online,29,122.62,3555.98
+2026-01-05,4K Conference Cam AI,Peripherals,North America,Retail Partner,2,419.62,839.24
+2026-01-04,ErgoKey Mechanical Pro,Peripherals,Latin America,Enterprise Sales,3,187.69,563.07
+2026-01-04,DataMesh Enterprise License,Cloud & AI Software,Europe,Marketplace,2,2610.62,5221.24
+2026-01-03,StudioDock Thunderbolt 5,Smart Devices,Asia Pacific,Enterprise Sales,27,341.03,9207.81
+2026-01-02,4K Conference Cam AI,Peripherals,North America,Direct Online,19,423.51,8046.69
+2026-01-02,24/7 SRE Priority Retainer,Managed Services,Europe,Direct Online,4,3288.83,13155.32
+2025-12-31,BioMetric Access Hub,Enterprise Hardware,Europe,Marketplace,2,684.3,1368.6
+2025-12-28,24/7 SRE Priority Retainer,Managed Services,North America,Direct Online,1,3379.91,3379.91
+2025-12-28,HyperRack Switch 48P,Enterprise Hardware,North America,Enterprise Sales,19,1396.65,26536.35
+2025-12-27,StudioDock Thunderbolt 5,Smart Devices,Latin America,Direct Online,21,335.26,7040.46
+2025-12-26,"UltraWide 38"" Curved Display",Peripherals,Asia Pacific,Enterprise Sales,18,877.98,15803.64
+2025-12-24,4K Conference Cam AI,Peripherals,North America,Direct Online,31,424.98,13174.38
+2025-12-24,"AeroBook Ultra 16""",Smart Devices,North America,Marketplace,11,1684.55,18530.05
+2025-12-23,PulseAI Analytics Suite,Cloud & AI Software,Europe,Retail Partner,2,1252.56,2505.12
+2025-12-21,NVMe Storage Array 16TB,Enterprise Hardware,Europe,Retail Partner,8,2189.55,17516.4
+2025-12-21,PulseAI Analytics Suite,Cloud & AI Software,North America,Direct Online,7,1254.87,8784.09
+2025-12-20,ZeroTrust Vault Add-on,Cloud & AI Software,North America,Direct Online,25,738.67,18466.75
+2025-12-20,ErgoKey Mechanical Pro,Peripherals,North America,Enterprise Sales,10,187.41,1874.1
+2025-12-18,ErgoKey Mechanical Pro,Peripherals,North America,Marketplace,36,178.85,6438.6
+2025-12-18,"UltraWide 38"" Curved Display",Peripherals,North America,Enterprise Sales,3,949.45,2848.35
+2025-12-18,Quarterly Security Audit,Managed Services,Asia Pacific,Direct Online,2,1913.2,3826.4
+2025-12-17,4K Conference Cam AI,Peripherals,Europe,Enterprise Sales,34,385,13090
+2025-12-17,Cloud Migration Sprint,Managed Services,North America,Retail Partner,5,4428.28,22141.4
+2025-12-15,"VisionTab Pro 14""",Smart Devices,Europe,Retail Partner,1,1211.2,1211.2
+2025-12-15,DataMesh Enterprise License,Cloud & AI Software,Latin America,Direct Online,6,2430.98,14585.88
+2025-12-14,NoiseShield ANC Headset,Smart Devices,Asia Pacific,Enterprise Sales,40,266.91,10676.4
+2025-12-14,PrecisionTrack Wireless Mouse,Peripherals,North America,Retail Partner,23,121.02,2783.46
+2025-12-11,HyperRack Switch 48P,Enterprise Hardware,Latin America,Direct Online,12,1321.7,15860.4
+2025-12-11,DataMesh Enterprise License,Cloud & AI Software,Latin America,Retail Partner,3,2421.1,7263.3
+2025-12-10,EdgeCompute Node X4,Enterprise Hardware,North America,Direct Online,14,1891.82,26485.48
+2025-12-10,DataMesh Enterprise License,Cloud & AI Software,Europe,Direct Online,2,2431.04,4862.08
+2025-12-08,ErgoKey Mechanical Pro,Peripherals,Asia Pacific,Enterprise Sales,13,199.4,2592.2
+2025-12-08,CloudSync Pro Seat Pack,Cloud & AI Software,North America,Direct Online,27,474.44,12809.88
+2025-12-08,"AeroBook Ultra 16""",Smart Devices,North America,Retail Partner,5,1753.19,8765.95
+2025-12-07,4K Conference Cam AI,Peripherals,Latin America,Retail Partner,41,397.32,16290.12
+2025-12-07,"UltraWide 38"" Curved Display",Peripherals,Asia Pacific,Direct Online,22,946.31,20818.82
+2025-12-06,PulseAI Analytics Suite,Cloud & AI Software,North America,Marketplace,11,1302.5,14327.5
+2025-12-05,PulseAI Analytics Suite,Cloud & AI Software,Europe,Direct Online,16,1246.32,19941.12
+2025-12-05,NoiseShield ANC Headset,Smart Devices,North America,Marketplace,14,283.37,3967.18
+2025-12-04,StudioDock Thunderbolt 5,Smart Devices,North America,Direct Online,5,341.64,1708.2
+2025-12-02,PrecisionTrack Wireless Mouse,Peripherals,North America,Enterprise Sales,41,114.26,4684.66
+2025-12-01,PrecisionTrack Wireless Mouse,Peripherals,North America,Marketplace,36,121.32,4367.52
